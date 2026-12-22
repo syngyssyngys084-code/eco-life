@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoLife — Экологиялық кеңестер</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>БІРГЕ ЖАСЫЛ БОЛАШАҚҚА</span><span>КІШКЕНТАЙ ҚАДАМ — ҮЛКЕН ӨЗГЕРІС</span></div>
+  <header class="site-header"><div class="nav-wrap">
+    <a href="index.html" class="brand"><span class="brand-mark">e</span> eco<span>life</span></a>
+    <button class="menu-toggle" aria-label="Мәзірді ашу" aria-expanded="false">☰</button>
+    <nav class="main-nav"><a href="index.html">Басты бет</a><a class="active" 
+      href="tips.html">Эко кеңестер</a>
+      <a href="projects.html">Жобалар</a>
+    </nav>
+    <a class="nav-cta" href="projects.html">Бастамаға қосылу <span>↗</span></a>
+  </div></header>
+  <main>
+    <section class="page-hero">
+      <div><span class="eyebrow"><i>/💧</i> САНАЛЫ ӨМІР САЛТЫ</span><h1>Күн сайынғы әдет,<br><em>үлкен өзгеріс.</em></h1><p>Табиғатты қорғауды күрделі нәрседен емес, күнделікті қарапайым әрекеттерден баста.</p></div>
+      <div class="page-hero-art"><img src="img/photo_5267182407184490445_y.jpg" alt="Табиғат пен экология"><span>LIVE<br>GREEN</span></div>
+    </section>
+    <section class="content-section">
+      <div class="section-heading"><div><span class="eyebrow">ПАЙДАЛЫ АҚПАРАТ</span><h2>Эко кеңестер</h2></div><p>Өзіңе қажетті тақырыпты таңда.</p></div>
+      <div class="filter-row filters" id="filter-buttons">
+        <button class="filter-btn active" type="button" data-filter="all">Барлығы</button>
+        <button class="filter-btn" type="button" data-filter="sorting">Қоқысты сұрыптау</button>
+        <button class="filter-btn" type="button" data-filter="tips">Күнделікті кеңестер</button>
+      </div>
+      <div class="grid tips-grid" id="tips-container"></div>
+    </section>
+    <section class="wide-poster"><img src="img/photo_5267182407184490487_x.jpg" alt="Қоқысты сұрыптау"><div><span class="eyebrow">ӘР ЗАТТЫҢ ӨЗ ОРНЫ БАР</span><h2>Сұрыптаудан баста.<br><em>Болашақты сақта.</em></h2><p>Қалдықтарды бөлек жинау — ресурстарды қайта пайдалануға көмектесетін маңызды қадам.</p></div></section>
+  </main>
+  <footer class="site-footer"><a href="index.html" class="brand footer-brand"><span class="brand-mark">e</span> eco<span>life</span></a><p>Табиғатты қорғау — ортақ міндетіміз.</p><span>© <span id="year"></span> EcoLife</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
